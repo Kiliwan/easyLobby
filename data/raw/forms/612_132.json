@@ -25,6 +25,12 @@
             "juristic_city": "Zürich",
             "value": "20'000.00",
             "date": "07.10.2026"
+          },
+          {
+            "juristic_name": "Swissmem",
+            "juristic_city": "Zürich",
+            "value": "65'000.00",
+            "date": "18.11.2026"
           }
         ],
         "natural_non_monetary": [],
@@ -34,6 +40,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "6d325d3017f4715ba007f54f103af987148ff52d9f74637ed26c231cfa1ee6d6"
+    "data_checksum_sha256": "489a19b229a9769c00516d6954cd2022624255609a7e6820dfe72f3e4e5b3382"
   }
 }
