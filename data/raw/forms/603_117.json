@@ -1,0 +1,23 @@
+{
+  "data": {
+    "label": "Déclaration du décompte final des recettes",
+    "download_path": "/api/frontend/latest/fr/downloads/campaigns/603/forms/117",
+    "form_label": "Déclaration du décompte final des recettes.",
+    "actor_label": "Sozialdemokratische Partei der Schweiz, Bern",
+    "campaign_label": "Par les charges, le résultat de votation suivant a été soutenu : Rejet de l'objet de la votation populaire.",
+    "form_data": {
+      "totals": {
+        "total": "CHF 544'834.00",
+        "monetary_allowances": "CHF 528'847.00",
+        "non_monetary_allowances": "CHF 3'335.00",
+        "events": "CHF 0.00",
+        "sales": "CHF 12'652.00",
+        "equity": "CHF 0.00"
+      }
+    }
+  },
+  "meta": {
+    "powered_by": "Sitrox",
+    "data_checksum_sha256": "c6f3adaa81549f48030d5a041581039fbc3e1819d05f43f4879efd356cdd3ae2"
+  }
+}
