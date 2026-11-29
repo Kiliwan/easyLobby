@@ -1,6 +1,6 @@
 {
   "ballotDate": "2026-11-29",
-  "timestamp": "2026-11-13T09:25:19",
+  "timestamp": "2026-11-29T14:02:48",
   "objects": [
     {
       "vorlagenId": 6900,
@@ -15,14 +15,14 @@
       "provisional": true,
       "accepted": null,
       "doubleMajority": true,
-      "yesPct": null,
-      "yesVotes": null,
-      "noVotes": null,
-      "turnoutPct": null,
-      "cantonsYes": null,
-      "cantonsNo": null,
-      "cantonsYesHalf": null,
-      "cantonsNoHalf": null
+      "yesPct": 43.702215234,
+      "yesVotes": 944973,
+      "noVotes": 1217327,
+      "turnoutPct": 48.001786567,
+      "cantonsYes": 1,
+      "cantonsNo": 12,
+      "cantonsYesHalf": 0,
+      "cantonsNoHalf": 5
     },
     {
       "vorlagenId": 6910,
@@ -37,14 +37,14 @@
       "provisional": true,
       "accepted": null,
       "doubleMajority": true,
-      "yesPct": null,
-      "yesVotes": null,
-      "noVotes": null,
-      "turnoutPct": null,
-      "cantonsYes": null,
-      "cantonsNo": null,
-      "cantonsYesHalf": null,
-      "cantonsNoHalf": null
+      "yesPct": 58.90798395,
+      "yesVotes": 1274476,
+      "noVotes": 889027,
+      "turnoutPct": 48.022422689,
+      "cantonsYes": 13,
+      "cantonsNo": 0,
+      "cantonsYesHalf": 5,
+      "cantonsNoHalf": 0
     },
     {
       "vorlagenId": 6920,
@@ -59,14 +59,14 @@
       "provisional": true,
       "accepted": null,
       "doubleMajority": true,
-      "yesPct": null,
-      "yesVotes": null,
-      "noVotes": null,
-      "turnoutPct": null,
-      "cantonsYes": null,
-      "cantonsNo": null,
-      "cantonsYesHalf": null,
-      "cantonsNoHalf": null
+      "yesPct": 42.494528614,
+      "yesVotes": 902877,
+      "noVotes": 1221813,
+      "turnoutPct": 47.788181914,
+      "cantonsYes": 2,
+      "cantonsNo": 11,
+      "cantonsYesHalf": 1,
+      "cantonsNoHalf": 4
     },
     {
       "vorlagenId": 6930,
@@ -81,14 +81,14 @@
       "provisional": true,
       "accepted": null,
       "doubleMajority": false,
-      "yesPct": null,
-      "yesVotes": null,
-      "noVotes": null,
-      "turnoutPct": null,
-      "cantonsYes": null,
-      "cantonsNo": null,
-      "cantonsYesHalf": null,
-      "cantonsNoHalf": null
+      "yesPct": 55.509070625,
+      "yesVotes": 1174759,
+      "noVotes": 941578,
+      "turnoutPct": 47.708591695,
+      "cantonsYes": 10,
+      "cantonsNo": 3,
+      "cantonsYesHalf": 5,
+      "cantonsNoHalf": 0
     }
   ]
 }
