@@ -1,6 +1,6 @@
 {
   "ballotDate": "2026-11-29",
-  "timestamp": "2026-11-29T14:02:48",
+  "timestamp": "2026-11-29T15:25:57",
   "objects": [
     {
       "vorlagenId": 6900,
@@ -11,17 +11,17 @@
         "fr": "Arrêté fédéral sur le financement additionnel de l’AVS par le biais d’un relèvement de la TVA",
         "it": "Decreto federale sul finanziamento supplementare dell’AVS mediante l’aumento dell’imposta sul valore aggiunto"
       },
-      "counted": false,
+      "counted": true,
       "provisional": true,
-      "accepted": null,
+      "accepted": false,
       "doubleMajority": true,
-      "yesPct": 43.702215234,
-      "yesVotes": 944973,
-      "noVotes": 1217327,
-      "turnoutPct": 48.001786567,
+      "yesPct": 44.797555025,
+      "yesVotes": 1212496,
+      "noVotes": 1494116,
+      "turnoutPct": 48.291810514,
       "cantonsYes": 1,
-      "cantonsNo": 12,
-      "cantonsYesHalf": 0,
+      "cantonsNo": 19,
+      "cantonsYesHalf": 1,
       "cantonsNoHalf": 5
     },
     {
@@ -33,17 +33,17 @@
         "fr": "Initiative populaire « Pour une limitation des feux d’artifice »",
         "it": "Iniziativa popolare «Per una limitazione dei fuochi d’artificio»"
       },
-      "counted": false,
+      "counted": true,
       "provisional": true,
-      "accepted": null,
+      "accepted": true,
       "doubleMajority": true,
-      "yesPct": 58.90798395,
-      "yesVotes": 1274476,
-      "noVotes": 889027,
-      "turnoutPct": 48.022422689,
-      "cantonsYes": 13,
+      "yesPct": 59.763017128,
+      "yesVotes": 1618560,
+      "noVotes": 1089737,
+      "turnoutPct": 48.309473311,
+      "cantonsYes": 20,
       "cantonsNo": 0,
-      "cantonsYesHalf": 5,
+      "cantonsYesHalf": 6,
       "cantonsNoHalf": 0
     },
     {
@@ -55,18 +55,18 @@
         "fr": "Initiative populaire « Oui à des impôts fédéraux équitables pour les couples mariés – Pour enfin en finir avec la discrimination du mariage ! »",
         "it": "Iniziativa popolare «Sì a imposte federali eque anche per i coniugi – Basta con la discriminazione del matrimonio!»"
       },
-      "counted": false,
+      "counted": true,
       "provisional": true,
-      "accepted": null,
+      "accepted": false,
       "doubleMajority": true,
-      "yesPct": 42.494528614,
-      "yesVotes": 902877,
-      "noVotes": 1221813,
-      "turnoutPct": 47.788181914,
+      "yesPct": 41.117772044,
+      "yesVotes": 1094537,
+      "noVotes": 1567419,
+      "turnoutPct": 48.098944736,
       "cantonsYes": 2,
-      "cantonsNo": 11,
+      "cantonsNo": 18,
       "cantonsYesHalf": 1,
-      "cantonsNoHalf": 4
+      "cantonsNoHalf": 5
     },
     {
       "vorlagenId": 6930,
@@ -77,18 +77,18 @@
         "fr": "Modification de la loi fédérale sur le matériel de guerre (LFMG)",
         "it": "Modifica della legge federale sul materiale bellico (LMB)"
       },
-      "counted": false,
+      "counted": true,
       "provisional": true,
-      "accepted": null,
+      "accepted": true,
       "doubleMajority": false,
-      "yesPct": 55.509070625,
-      "yesVotes": 1174759,
-      "noVotes": 941578,
-      "turnoutPct": 47.708591695,
-      "cantonsYes": 10,
-      "cantonsNo": 3,
+      "yesPct": 54.289165131,
+      "yesVotes": 1439715,
+      "noVotes": 1212223,
+      "turnoutPct": 48.03214629,
+      "cantonsYes": 16,
+      "cantonsNo": 4,
       "cantonsYesHalf": 5,
-      "cantonsNoHalf": 0
+      "cantonsNoHalf": 1
     }
   ]
 }
