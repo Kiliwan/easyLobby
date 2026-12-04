@@ -1,0 +1,33 @@
+{
+  "data": {
+    "label": "Déclaration de libéralités supérieures à 15 000 francs (décompte final)",
+    "download_path": "/api/frontend/latest/fr/downloads/campaigns/601/forms/116",
+    "form_label": "Déclaration de libéralités supérieures à 15 000 francs par donatrice ou par donateur.",
+    "actor_label": "Agri Médias Sàrl, Lausanne",
+    "form_data": {
+      "allowances": {
+        "natural_monetary": [],
+        "juristic_monetary": [
+          {
+            "juristic_name": "Prométerre",
+            "juristic_city": "Lausanne",
+            "value": "50'000.00",
+            "date": "17.08.2026"
+          },
+          {
+            "juristic_name": "AgorA",
+            "juristic_city": "Lausanne",
+            "value": "46'500.00",
+            "date": "06.10.2026"
+          }
+        ],
+        "natural_non_monetary": [],
+        "juristic_non_monetary": []
+      }
+    }
+  },
+  "meta": {
+    "powered_by": "Sitrox",
+    "data_checksum_sha256": "ba40fbe5854ab0f0434a629f763fe186f0661f180a0dba5f25aabbe32d7f23fb"
+  }
+}

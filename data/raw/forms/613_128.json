@@ -25,6 +25,12 @@
             "juristic_city": "Bern",
             "value": "50'000.00",
             "date": "06.10.2026"
+          },
+          {
+            "juristic_name": "FDP.Die Liberalen Frauen",
+            "juristic_city": "Bern",
+            "value": "20'000.00",
+            "date": "25.11.2026"
           }
         ],
         "natural_non_monetary": [],
@@ -34,6 +40,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "34b38ce32fcbb4e81f783b98fc14c71c6698629310a9094b7642b00ae9484410"
+    "data_checksum_sha256": "7d433ce0c55f860bc46fd31df2b7b5a2439caef981697626429b49ed4e58473a"
   }
 }
