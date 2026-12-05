@@ -607,6 +607,14 @@
                         "campaign_id": 607,
                         "download_path": "/api/frontend/latest/it/downloads/campaigns/607/forms/111",
                         "children": []
+                      },
+                      {
+                        "id": 117,
+                        "label": "Comunicazione del conto finale delle entrate",
+                        "type": "form",
+                        "campaign_id": 607,
+                        "download_path": "/api/frontend/latest/it/downloads/campaigns/607/forms/117",
+                        "children": []
                       }
                     ]
                   }
@@ -726,6 +734,22 @@
                         "type": "form",
                         "campaign_id": 605,
                         "download_path": "/api/frontend/latest/it/downloads/campaigns/605/forms/112",
+                        "children": []
+                      },
+                      {
+                        "id": 117,
+                        "label": "Comunicazione del conto finale delle entrate",
+                        "type": "form",
+                        "campaign_id": 605,
+                        "download_path": "/api/frontend/latest/it/downloads/campaigns/605/forms/117",
+                        "children": []
+                      },
+                      {
+                        "id": 118,
+                        "label": "Comunicazione di liberalità superiori a 15 000 franchi (conto finale)",
+                        "type": "form",
+                        "campaign_id": 605,
+                        "download_path": "/api/frontend/latest/it/downloads/campaigns/605/forms/118",
                         "children": []
                       }
                     ]
@@ -18836,6 +18860,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "db568be0972f24db5d01a1870882e4cdb03a29b525a645ad0c594e947dbc348d"
+    "data_checksum_sha256": "f0fbd55fe6b94411a671500445dba9e1f224a7bf4cfbfe8ba31cf0bf51ce59eb"
   }
 }

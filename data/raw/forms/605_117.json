@@ -1,0 +1,23 @@
+{
+  "data": {
+    "label": "Déclaration du décompte final des recettes",
+    "download_path": "/api/frontend/latest/fr/downloads/campaigns/605/forms/117",
+    "form_label": "Déclaration du décompte final des recettes.",
+    "actor_label": "Überparteiliches Komitee Nein zur Neutralitätsinitiative, Zürich",
+    "campaign_label": "Par les charges, le résultat de votation suivant a été soutenu : Rejet de l'objet de la votation populaire.",
+    "form_data": {
+      "totals": {
+        "total": "CHF 1'186'950.66",
+        "monetary_allowances": "CHF 1'138'892.76",
+        "non_monetary_allowances": "CHF 48'057.90",
+        "events": "CHF 0.00",
+        "sales": "CHF 0.00",
+        "equity": "CHF 0.00"
+      }
+    }
+  },
+  "meta": {
+    "powered_by": "Sitrox",
+    "data_checksum_sha256": "c45fdadf8ca4d0c83f63ba46df7618fbecb137554d99f0c168fb7c27d5716b29"
+  }
+}

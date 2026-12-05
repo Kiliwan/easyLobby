@@ -607,6 +607,14 @@
                         "campaign_id": 607,
                         "download_path": "/api/frontend/latest/fr/downloads/campaigns/607/forms/111",
                         "children": []
+                      },
+                      {
+                        "id": 117,
+                        "label": "Déclaration du décompte final des recettes",
+                        "type": "form",
+                        "campaign_id": 607,
+                        "download_path": "/api/frontend/latest/fr/downloads/campaigns/607/forms/117",
+                        "children": []
                       }
                     ]
                   }
@@ -726,6 +734,22 @@
                         "type": "form",
                         "campaign_id": 605,
                         "download_path": "/api/frontend/latest/fr/downloads/campaigns/605/forms/112",
+                        "children": []
+                      },
+                      {
+                        "id": 117,
+                        "label": "Déclaration du décompte final des recettes",
+                        "type": "form",
+                        "campaign_id": 605,
+                        "download_path": "/api/frontend/latest/fr/downloads/campaigns/605/forms/117",
+                        "children": []
+                      },
+                      {
+                        "id": 118,
+                        "label": "Déclaration de libéralités supérieures à 15 000 francs (décompte final)",
+                        "type": "form",
+                        "campaign_id": 605,
+                        "download_path": "/api/frontend/latest/fr/downloads/campaigns/605/forms/118",
                         "children": []
                       }
                     ]
@@ -18836,6 +18860,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "cc3619e27606bc15aaa77c29e77188cf2d19e28cfff898e8559a546f9d567334"
+    "data_checksum_sha256": "c3f555efe2398db2278d3589c6a290d45f6dd75bd22d9fb0b6816cf8ac62749c"
   }
 }
