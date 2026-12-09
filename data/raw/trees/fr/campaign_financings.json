@@ -705,6 +705,22 @@
                         "campaign_id": 602,
                         "download_path": "/api/frontend/latest/fr/downloads/campaigns/602/forms/112",
                         "children": []
+                      },
+                      {
+                        "id": 117,
+                        "label": "Déclaration du décompte final des recettes",
+                        "type": "form",
+                        "campaign_id": 602,
+                        "download_path": "/api/frontend/latest/fr/downloads/campaigns/602/forms/117",
+                        "children": []
+                      },
+                      {
+                        "id": 118,
+                        "label": "Déclaration de libéralités supérieures à 15 000 francs (décompte final)",
+                        "type": "form",
+                        "campaign_id": 602,
+                        "download_path": "/api/frontend/latest/fr/downloads/campaigns/602/forms/118",
+                        "children": []
                       }
                     ]
                   }
@@ -840,6 +856,22 @@
                         "type": "form",
                         "campaign_id": 597,
                         "download_path": "/api/frontend/latest/fr/downloads/campaigns/597/forms/114",
+                        "children": []
+                      },
+                      {
+                        "id": 115,
+                        "label": "Déclaration du décompte final des recettes",
+                        "type": "form",
+                        "campaign_id": 597,
+                        "download_path": "/api/frontend/latest/fr/downloads/campaigns/597/forms/115",
+                        "children": []
+                      },
+                      {
+                        "id": 116,
+                        "label": "Déclaration de libéralités supérieures à 15 000 francs (décompte final)",
+                        "type": "form",
+                        "campaign_id": 597,
+                        "download_path": "/api/frontend/latest/fr/downloads/campaigns/597/forms/116",
                         "children": []
                       }
                     ]
@@ -18860,6 +18892,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "c3f555efe2398db2278d3589c6a290d45f6dd75bd22d9fb0b6816cf8ac62749c"
+    "data_checksum_sha256": "a8920eb3aa20c45e159b98a4c51d43d7e38008da16359c9e770eec0f848d6c43"
   }
 }

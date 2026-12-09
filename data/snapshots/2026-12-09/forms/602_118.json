@@ -1,0 +1,77 @@
+{
+  "data": {
+    "label": "Déclaration de libéralités supérieures à 15 000 francs (décompte final)",
+    "download_path": "/api/frontend/latest/fr/downloads/campaigns/602/forms/118",
+    "form_label": "Déclaration de libéralités supérieures à 15 000 francs par donatrice ou par donateur.",
+    "actor_label": "Wahrung der Schweizer Neutralität, Herrliberg",
+    "form_data": {
+      "allowances": {
+        "natural_monetary": [
+          {
+            "natural_first_name": "Christoph",
+            "natural_name": "Blocher",
+            "natural_city": "Herrliberg",
+            "living_abroad": false,
+            "value": "4'378'865.45",
+            "date": "27.10.2026"
+          },
+          {
+            "natural_first_name": "Albert",
+            "natural_name": "Stähli",
+            "natural_city": "Thalwil",
+            "living_abroad": false,
+            "value": "167'473.50",
+            "date": "26.08.2026"
+          }
+        ],
+        "juristic_monetary": [
+          {
+            "juristic_name": "Stiftung für bürgerliche Politik",
+            "juristic_city": "Zug",
+            "value": "100'000.00",
+            "date": "03.06.2026"
+          },
+          {
+            "juristic_name": "Pro Schweiz",
+            "juristic_city": "Bern",
+            "value": "1'375'178.44",
+            "date": "19.11.2026"
+          },
+          {
+            "juristic_name": "Emil Frey AG",
+            "juristic_city": "Zürich",
+            "value": "100'000.00",
+            "date": "20.07.2026"
+          },
+          {
+            "juristic_name": "Schweizerische Volkspartei (SVP)",
+            "juristic_city": "Bern",
+            "value": "50'000.00",
+            "date": "14.10.2026"
+          },
+          {
+            "juristic_name": "Verein zur Wahrung der Schweizer Neutralität",
+            "juristic_city": "Herrliberg",
+            "value": "133'316.58",
+            "date": "27.09.2025"
+          }
+        ],
+        "natural_non_monetary": [],
+        "juristic_non_monetary": [
+          {
+            "juristic_name": "Pro Schweiz",
+            "juristic_city": "Bern",
+            "service_type": "Prestation de services",
+            "service_description": "Arbeitsleistung",
+            "value": "130'821.98",
+            "date": "04.12.2026"
+          }
+        ]
+      }
+    }
+  },
+  "meta": {
+    "powered_by": "Sitrox",
+    "data_checksum_sha256": "ce27f4a89138162695c7d816e841d1e7d8c123768e5c4143ebe5f98fb8dc7cf6"
+  }
+}

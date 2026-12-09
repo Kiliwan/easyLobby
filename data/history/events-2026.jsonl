@@ -540,3 +540,7 @@
 {"ts":"2026-12-05T12:56:59.545Z","event":"form_first_seen","voteId":31,"campaignId":607,"formId":117,"checksum":"336361f4679aa35e91a379e500acdbe0507b75719bf47e3f2823ecaf4fc24732","total":1486144}
 {"ts":"2026-12-05T12:56:59.545Z","event":"form_first_seen","voteId":31,"campaignId":605,"formId":117,"checksum":"c45fdadf8ca4d0c83f63ba46df7618fbecb137554d99f0c168fb7c27d5716b29","total":118695066}
 {"ts":"2026-12-05T12:56:59.545Z","event":"form_first_seen","voteId":31,"campaignId":605,"formId":118,"checksum":"d9b5f69b1d4d3cbe7f55ea278ab6540a5e5847aa54c8a5c94ed94224e4338e4c","total":null}
+{"ts":"2026-12-09T17:39:51.350Z","event":"form_first_seen","voteId":31,"campaignId":602,"formId":117,"checksum":"25b302853664dc90837cfe566c2bca358e9784f4d17a445b2afe44381831b8c9","total":676084692}
+{"ts":"2026-12-09T17:39:51.350Z","event":"form_first_seen","voteId":31,"campaignId":602,"formId":118,"checksum":"ce27f4a89138162695c7d816e841d1e7d8c123768e5c4143ebe5f98fb8dc7cf6","total":null}
+{"ts":"2026-12-09T17:39:51.350Z","event":"form_first_seen","voteId":32,"campaignId":597,"formId":115,"checksum":"8f86987bd3ea277c6dfa9882e516cd741b748aa08dd53d903cf28ab19a0846d8","total":156501968}
+{"ts":"2026-12-09T17:39:51.350Z","event":"form_first_seen","voteId":32,"campaignId":597,"formId":116,"checksum":"e2fc22c301cc01b1a35156207ef63dd720592206917a6e8aab131194ce95dcf6","total":null}
