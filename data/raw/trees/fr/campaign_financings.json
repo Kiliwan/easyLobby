@@ -2,6 +2,37 @@
   "data": {
     "tree_roots": [
       {
+        "id": 37,
+        "label": "28.02.2027 Oui à l’interdiction d’importer du foie gras (initiative foie gras)",
+        "type": "campaign_financing",
+        "header_text": "2027",
+        "children": []
+      },
+      {
+        "id": 38,
+        "label": "28.02.2027 Pour un droit de la nationalité moderne (initiative pour la démocratie)",
+        "type": "campaign_financing",
+        "children": []
+      },
+      {
+        "id": 39,
+        "label": "28.02.2027 Arrêté fédéral du 19 juin 2026 portant approbation de l’Accord de partenariat économique entre les États de l’AELE et la Malaisie",
+        "type": "campaign_financing",
+        "children": []
+      },
+      {
+        "id": 40,
+        "label": "28.02.2027 Modification du 19 juin 2026 de la loi sur l’énergie nucléaire (LENu)",
+        "type": "campaign_financing",
+        "children": []
+      },
+      {
+        "id": 41,
+        "label": "28.02.2027 Modification du 19 juin 2026 de la loi fédérale permettant d’étendre le champ d’application de la convention collective de travail (Extension de salaires minimaux inférieurs aux salaires minimaux cantonaux)",
+        "type": "campaign_financing",
+        "children": []
+      },
+      {
         "id": 33,
         "label": "29.11.2026 Arrêté fédéral du 19 juin 2026 sur le financement additionnel de l’AVS par le biais d’un relèvement de la TVA",
         "type": "campaign_financing",
@@ -18892,6 +18923,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "a8920eb3aa20c45e159b98a4c51d43d7e38008da16359c9e770eec0f848d6c43"
+    "data_checksum_sha256": "d8c85ba828a731a41961d6ceab5fead0ea097089a0ef00d4a86d389668d57b0a"
   }
 }

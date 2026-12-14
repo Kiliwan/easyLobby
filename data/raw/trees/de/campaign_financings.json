@@ -2,6 +2,37 @@
   "data": {
     "tree_roots": [
       {
+        "id": 37,
+        "label": "28.02.2027 Ja zum Importverbot für Stopfleber (Stopfleber-Initiative)",
+        "type": "campaign_financing",
+        "header_text": "2027",
+        "children": []
+      },
+      {
+        "id": 38,
+        "label": "28.02.2027 Für ein modernes Bürgerrecht (Demokratie-Initiative)",
+        "type": "campaign_financing",
+        "children": []
+      },
+      {
+        "id": 39,
+        "label": "28.02.2027 Bundesbeschluss vom 19. Juni 2026 über die Genehmigung des Wirtschaftspartnerschaftsabkommens zwischen den EFTA-Staaten und Malaysia",
+        "type": "campaign_financing",
+        "children": []
+      },
+      {
+        "id": 40,
+        "label": "28.02.2027 Änderung vom 19. Juni 2026 des Kernenergiegesetzes (KEG)",
+        "type": "campaign_financing",
+        "children": []
+      },
+      {
+        "id": 41,
+        "label": "28.02.2027 Änderung vom 19. Juni 2026 des Bundesgesetzes über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen (Allgemeinverbindlicherklärung von Mindestlöhnen, die unter kantonalen Mindestlöhnen liegen)",
+        "type": "campaign_financing",
+        "children": []
+      },
+      {
         "id": 33,
         "label": "29.11.2026 Bundesbeschluss vom 19. Juni 2026 über die Zusatzfinanzierung der AHV durch eine Erhöhung der Mehrwertsteuer",
         "type": "campaign_financing",
@@ -18892,6 +18923,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "a957da41cd38d1056414b324bc00ade6af2ce044ee4f7883fa00aeeeee13fedc"
+    "data_checksum_sha256": "e684bddee312627a384bb90b29c0ceb461cdf81c9592abb8fed186621ab0a7d8"
   }
 }

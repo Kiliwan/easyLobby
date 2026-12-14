@@ -2,6 +2,37 @@
   "data": {
     "tree_roots": [
       {
+        "id": 37,
+        "label": "28.02.2027 Sì al divieto di importazione di foie gras (Iniziativa foie gras)",
+        "type": "campaign_financing",
+        "header_text": "2027",
+        "children": []
+      },
+      {
+        "id": 38,
+        "label": "28.02.2027 Per un diritto di cittadinanza moderno (Iniziativa per la democrazia)",
+        "type": "campaign_financing",
+        "children": []
+      },
+      {
+        "id": 39,
+        "label": "28.02.2027 Decreto federale del 19 giugno 2026 che approva l’Accordo di partenariato economico tra gli Stati dell’AELS e la Malaysia",
+        "type": "campaign_financing",
+        "children": []
+      },
+      {
+        "id": 40,
+        "label": "28.02.2027 Modifica del 19 giugno 2026 della legge federale sull’energia nucleare (LENu)",
+        "type": "campaign_financing",
+        "children": []
+      },
+      {
+        "id": 41,
+        "label": "28.02.2027 Modifica del 19 giugno 2026 della legge federale concernente il conferimento del carattere obbligatorio generale al contratto collettivo di lavoro (Conferimento del carattere obbligatorio generale ai salari minimi inferiori ai salari minimi cantonali)",
+        "type": "campaign_financing",
+        "children": []
+      },
+      {
         "id": 33,
         "label": "29.11.2026 Decreto federale del 19 giugno 2026 sul finanziamento supplementare dell’AVS mediante l’aumento dell’imposta sul valore aggiunto",
         "type": "campaign_financing",
@@ -18892,6 +18923,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "9328d85c7a51f9cf56bbf0bc3acee2a17174ec6672e9e80b63167894fe043148"
+    "data_checksum_sha256": "47cd74a95f794b2ae80f191f966033aa6d8107a7df7878b5d9a8ff6aee847883"
   }
 }
