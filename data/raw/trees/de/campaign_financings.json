@@ -24,7 +24,37 @@
         "id": 40,
         "label": "28.02.2027 Änderung vom 19. Juni 2026 des Kernenergiegesetzes (KEG)",
         "type": "campaign_financing",
-        "children": []
+        "children": [
+          {
+            "id": 0,
+            "label": "Juristische Personen oder Personengesellschaften",
+            "type": "actor_category",
+            "children": [
+              {
+                "id": 228,
+                "label": "Schweizerischer Gewerbeverband, Bern",
+                "type": "actor",
+                "children": [
+                  {
+                    "id": 627,
+                    "label": "Annahme der Abstimmungsvorlage",
+                    "type": "campaign",
+                    "children": [
+                      {
+                        "id": 147,
+                        "label": "Offenlegung der budgetierten Einnahmen",
+                        "type": "form",
+                        "campaign_id": 627,
+                        "download_path": "/api/frontend/latest/de/downloads/campaigns/627/forms/147",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "id": 41,
@@ -18923,6 +18953,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "e684bddee312627a384bb90b29c0ceb461cdf81c9592abb8fed186621ab0a7d8"
+    "data_checksum_sha256": "59a52cc2055e0b937e91a0bfb9d2ef303e7ed5477784e52051064e4692a4f780"
   }
 }

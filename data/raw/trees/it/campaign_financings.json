@@ -24,7 +24,37 @@
         "id": 40,
         "label": "28.02.2027 Modifica del 19 giugno 2026 della legge federale sull’energia nucleare (LENu)",
         "type": "campaign_financing",
-        "children": []
+        "children": [
+          {
+            "id": 0,
+            "label": "Persone giuridiche o società di persone",
+            "type": "actor_category",
+            "children": [
+              {
+                "id": 228,
+                "label": "Unione svizzera delle arti e mestieri, Berna",
+                "type": "actor",
+                "children": [
+                  {
+                    "id": 627,
+                    "label": "Adozione dell'oggetto della votazione popolare",
+                    "type": "campaign",
+                    "children": [
+                      {
+                        "id": 147,
+                        "label": "Comunicazione delle entrate preventivate",
+                        "type": "form",
+                        "campaign_id": 627,
+                        "download_path": "/api/frontend/latest/it/downloads/campaigns/627/forms/147",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "id": 41,
@@ -18923,6 +18953,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "47cd74a95f794b2ae80f191f966033aa6d8107a7df7878b5d9a8ff6aee847883"
+    "data_checksum_sha256": "0616c3b3d766013c34675de71e5976c17c04cced70dd28f55875615f1d01e4e5"
   }
 }
