@@ -202,6 +202,22 @@
                         "campaign_id": 625,
                         "download_path": "/api/frontend/latest/de/downloads/campaigns/625/forms/119",
                         "children": []
+                      },
+                      {
+                        "id": 121,
+                        "label": "Offenlegung der Schlussrechnung über die Einnahmen",
+                        "type": "form",
+                        "campaign_id": 625,
+                        "download_path": "/api/frontend/latest/de/downloads/campaigns/625/forms/121",
+                        "children": []
+                      },
+                      {
+                        "id": 122,
+                        "label": "Offenlegung von Zuwendungen über 15 000 Franken (Schlussrechnung)",
+                        "type": "form",
+                        "campaign_id": 625,
+                        "download_path": "/api/frontend/latest/de/downloads/campaigns/625/forms/122",
+                        "children": []
                       }
                     ]
                   }
@@ -571,6 +587,22 @@
                         "type": "form",
                         "campaign_id": 606,
                         "download_path": "/api/frontend/latest/de/downloads/campaigns/606/forms/132",
+                        "children": []
+                      },
+                      {
+                        "id": 133,
+                        "label": "Offenlegung der Schlussrechnung über die Einnahmen",
+                        "type": "form",
+                        "campaign_id": 606,
+                        "download_path": "/api/frontend/latest/de/downloads/campaigns/606/forms/133",
+                        "children": []
+                      },
+                      {
+                        "id": 134,
+                        "label": "Offenlegung von Zuwendungen über 15 000 Franken (Schlussrechnung)",
+                        "type": "form",
+                        "campaign_id": 606,
+                        "download_path": "/api/frontend/latest/de/downloads/campaigns/606/forms/134",
                         "children": []
                       }
                     ]
@@ -18953,6 +18985,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "59a52cc2055e0b937e91a0bfb9d2ef303e7ed5477784e52051064e4692a4f780"
+    "data_checksum_sha256": "e88156ff7e9fc7b679a8388e662caff3038236ba2d504bb161541428da8e1b9c"
   }
 }
