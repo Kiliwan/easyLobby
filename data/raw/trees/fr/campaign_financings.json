@@ -31,6 +31,36 @@
             "type": "actor_category",
             "children": [
               {
+                "id": 42,
+                "label": "Union Démocratique du Centre (UDC), Bern",
+                "type": "actor",
+                "children": [
+                  {
+                    "id": 632,
+                    "label": "Adoption de l'objet de la votation populaire",
+                    "type": "campaign",
+                    "children": [
+                      {
+                        "id": 147,
+                        "label": "Déclaration des recettes budgétées",
+                        "type": "form",
+                        "campaign_id": 632,
+                        "download_path": "/api/frontend/latest/fr/downloads/campaigns/632/forms/147",
+                        "children": []
+                      },
+                      {
+                        "id": 148,
+                        "label": "Déclaration de libéralités supérieures à 15 000 francs",
+                        "type": "form",
+                        "campaign_id": 632,
+                        "download_path": "/api/frontend/latest/fr/downloads/campaigns/632/forms/148",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
                 "id": 228,
                 "label": "Union suisse des arts et métiers, Berne",
                 "type": "actor",
@@ -505,6 +535,22 @@
                         "type": "form",
                         "campaign_id": 617,
                         "download_path": "/api/frontend/latest/fr/downloads/campaigns/617/forms/132",
+                        "children": []
+                      },
+                      {
+                        "id": 133,
+                        "label": "Déclaration du décompte final des recettes",
+                        "type": "form",
+                        "campaign_id": 617,
+                        "download_path": "/api/frontend/latest/fr/downloads/campaigns/617/forms/133",
+                        "children": []
+                      },
+                      {
+                        "id": 134,
+                        "label": "Déclaration de libéralités supérieures à 15 000 francs (décompte final)",
+                        "type": "form",
+                        "campaign_id": 617,
+                        "download_path": "/api/frontend/latest/fr/downloads/campaigns/617/forms/134",
                         "children": []
                       }
                     ]
@@ -18985,6 +19031,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "2f10ca2059daf649eb56ce74d8c5e66073789eff16ac1d222ecd9b5cf91cd1d1"
+    "data_checksum_sha256": "a23a4a3e6666bd6e0c658f33c185563c298b3633f73e263badf5e6d05f70fa02"
   }
 }

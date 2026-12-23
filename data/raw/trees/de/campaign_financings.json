@@ -31,6 +31,36 @@
             "type": "actor_category",
             "children": [
               {
+                "id": 42,
+                "label": "Schweizerische Volkspartei (SVP), Bern",
+                "type": "actor",
+                "children": [
+                  {
+                    "id": 632,
+                    "label": "Annahme der Abstimmungsvorlage",
+                    "type": "campaign",
+                    "children": [
+                      {
+                        "id": 147,
+                        "label": "Offenlegung der budgetierten Einnahmen",
+                        "type": "form",
+                        "campaign_id": 632,
+                        "download_path": "/api/frontend/latest/de/downloads/campaigns/632/forms/147",
+                        "children": []
+                      },
+                      {
+                        "id": 148,
+                        "label": "Offenlegung von Zuwendungen über 15 000 Franken",
+                        "type": "form",
+                        "campaign_id": 632,
+                        "download_path": "/api/frontend/latest/de/downloads/campaigns/632/forms/148",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
                 "id": 228,
                 "label": "Schweizerischer Gewerbeverband, Bern",
                 "type": "actor",
@@ -535,6 +565,22 @@
                         "type": "form",
                         "campaign_id": 617,
                         "download_path": "/api/frontend/latest/de/downloads/campaigns/617/forms/132",
+                        "children": []
+                      },
+                      {
+                        "id": 133,
+                        "label": "Offenlegung der Schlussrechnung über die Einnahmen",
+                        "type": "form",
+                        "campaign_id": 617,
+                        "download_path": "/api/frontend/latest/de/downloads/campaigns/617/forms/133",
+                        "children": []
+                      },
+                      {
+                        "id": 134,
+                        "label": "Offenlegung von Zuwendungen über 15 000 Franken (Schlussrechnung)",
+                        "type": "form",
+                        "campaign_id": 617,
+                        "download_path": "/api/frontend/latest/de/downloads/campaigns/617/forms/134",
                         "children": []
                       }
                     ]
@@ -18985,6 +19031,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "e88156ff7e9fc7b679a8388e662caff3038236ba2d504bb161541428da8e1b9c"
+    "data_checksum_sha256": "c8f1a779ea3f32b92263f4b420d36e70d2b0fe5fc46d08d109c9afcffa6053f8"
   }
 }

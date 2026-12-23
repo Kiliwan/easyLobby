@@ -1,0 +1,27 @@
+{
+  "data": {
+    "label": "Déclaration de libéralités supérieures à 15 000 francs (décompte final)",
+    "download_path": "/api/frontend/latest/fr/downloads/campaigns/617/forms/134",
+    "form_label": "Déclaration de libéralités supérieures à 15 000 francs par donatrice ou par donateur.",
+    "actor_label": "Offiziersgesellschaft des Kantons St.Gallen, St. Gallen",
+    "form_data": {
+      "allowances": {
+        "natural_monetary": [],
+        "juristic_monetary": [
+          {
+            "juristic_name": "Kantonale St.Gallische Winkelriedstiftung",
+            "juristic_city": "St. Gallen",
+            "value": "100'000.00",
+            "date": "28.09.2026"
+          }
+        ],
+        "natural_non_monetary": [],
+        "juristic_non_monetary": []
+      }
+    }
+  },
+  "meta": {
+    "powered_by": "Sitrox",
+    "data_checksum_sha256": "65a1fcc8467b1dfc7c7da0010091c873243cffd48c813ee809de620e25d35ca1"
+  }
+}

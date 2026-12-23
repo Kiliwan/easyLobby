@@ -31,6 +31,36 @@
             "type": "actor_category",
             "children": [
               {
+                "id": 42,
+                "label": "Unione Democratica di Centro (UDC), Bern",
+                "type": "actor",
+                "children": [
+                  {
+                    "id": 632,
+                    "label": "Adozione dell'oggetto della votazione popolare",
+                    "type": "campaign",
+                    "children": [
+                      {
+                        "id": 147,
+                        "label": "Comunicazione delle entrate preventivate",
+                        "type": "form",
+                        "campaign_id": 632,
+                        "download_path": "/api/frontend/latest/it/downloads/campaigns/632/forms/147",
+                        "children": []
+                      },
+                      {
+                        "id": 148,
+                        "label": "Comunicazione di liberalità superiori a 15 000 franchi",
+                        "type": "form",
+                        "campaign_id": 632,
+                        "download_path": "/api/frontend/latest/it/downloads/campaigns/632/forms/148",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
                 "id": 228,
                 "label": "Unione svizzera delle arti e mestieri, Berna",
                 "type": "actor",
@@ -505,6 +535,22 @@
                         "type": "form",
                         "campaign_id": 617,
                         "download_path": "/api/frontend/latest/it/downloads/campaigns/617/forms/132",
+                        "children": []
+                      },
+                      {
+                        "id": 133,
+                        "label": "Comunicazione del conto finale delle entrate",
+                        "type": "form",
+                        "campaign_id": 617,
+                        "download_path": "/api/frontend/latest/it/downloads/campaigns/617/forms/133",
+                        "children": []
+                      },
+                      {
+                        "id": 134,
+                        "label": "Comunicazione di liberalità superiori a 15 000 franchi (conto finale)",
+                        "type": "form",
+                        "campaign_id": 617,
+                        "download_path": "/api/frontend/latest/it/downloads/campaigns/617/forms/134",
                         "children": []
                       }
                     ]
@@ -18985,6 +19031,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "c028544a9f87dc64b3db349066f79e2116c874908eb6ab6026af4ff4c0f60eb1"
+    "data_checksum_sha256": "934df3196b80502014dfe945c8b976e2ba8889370d6e0f5ef524f77c075ff4d8"
   }
 }

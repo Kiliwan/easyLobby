@@ -1,0 +1,23 @@
+{
+  "data": {
+    "label": "Déclaration du décompte final des recettes",
+    "download_path": "/api/frontend/latest/fr/downloads/campaigns/617/forms/133",
+    "form_label": "Déclaration du décompte final des recettes.",
+    "actor_label": "Offiziersgesellschaft des Kantons St.Gallen, St. Gallen",
+    "campaign_label": "Par les charges, le résultat de votation suivant a été soutenu : Adoption de l'objet de la votation populaire.",
+    "form_data": {
+      "totals": {
+        "total": "CHF 104'051.22",
+        "monetary_allowances": "CHF 101'000.00",
+        "non_monetary_allowances": "CHF 0.00",
+        "events": "CHF 0.00",
+        "sales": "CHF 0.00",
+        "equity": "CHF 3'051.22"
+      }
+    }
+  },
+  "meta": {
+    "powered_by": "Sitrox",
+    "data_checksum_sha256": "58dc9e962db62e9b94c2a8f96f3133d4d88957481ec90195fcdb57d2fa674cb3"
+  }
+}
