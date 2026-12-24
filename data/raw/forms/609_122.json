@@ -1,0 +1,33 @@
+{
+  "data": {
+    "label": "Déclaration de libéralités supérieures à 15 000 francs (décompte final)",
+    "download_path": "/api/frontend/latest/fr/downloads/campaigns/609/forms/122",
+    "form_label": "Déclaration de libéralités supérieures à 15 000 francs par donatrice ou par donateur.",
+    "actor_label": "Union Démocratique du Centre (UDC), Bern",
+    "form_data": {
+      "allowances": {
+        "natural_monetary": [],
+        "juristic_monetary": [
+          {
+            "juristic_name": "Swiss Life AG",
+            "juristic_city": "Zürich",
+            "value": "75'000.00",
+            "date": "15.10.2026"
+          },
+          {
+            "juristic_name": "Swissmem",
+            "juristic_city": "Zürich",
+            "value": "50'000.00",
+            "date": "27.10.2026"
+          }
+        ],
+        "natural_non_monetary": [],
+        "juristic_non_monetary": []
+      }
+    }
+  },
+  "meta": {
+    "powered_by": "Sitrox",
+    "data_checksum_sha256": "572522b2d50af5e638f1b295a87a7fca9d2a0f50011a406c22e2dad35db26bb6"
+  }
+}

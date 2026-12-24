@@ -240,6 +240,22 @@
                         "campaign_id": 609,
                         "download_path": "/api/frontend/latest/it/downloads/campaigns/609/forms/120",
                         "children": []
+                      },
+                      {
+                        "id": 121,
+                        "label": "Comunicazione del conto finale delle entrate",
+                        "type": "form",
+                        "campaign_id": 609,
+                        "download_path": "/api/frontend/latest/it/downloads/campaigns/609/forms/121",
+                        "children": []
+                      },
+                      {
+                        "id": 122,
+                        "label": "Comunicazione di liberalità superiori a 15 000 franchi (conto finale)",
+                        "type": "form",
+                        "campaign_id": 609,
+                        "download_path": "/api/frontend/latest/it/downloads/campaigns/609/forms/122",
+                        "children": []
                       }
                     ]
                   }
@@ -19031,6 +19047,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "934df3196b80502014dfe945c8b976e2ba8889370d6e0f5ef524f77c075ff4d8"
+    "data_checksum_sha256": "16b882a85272f03f98c1ffd2dec996fe0995427d1697e7f3bd515dc39469e03e"
   }
 }
