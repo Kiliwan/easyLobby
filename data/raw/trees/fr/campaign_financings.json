@@ -456,6 +456,22 @@
                         "campaign_id": 613,
                         "download_path": "/api/frontend/latest/fr/downloads/campaigns/613/forms/128",
                         "children": []
+                      },
+                      {
+                        "id": 129,
+                        "label": "Déclaration du décompte final des recettes",
+                        "type": "form",
+                        "campaign_id": 613,
+                        "download_path": "/api/frontend/latest/fr/downloads/campaigns/613/forms/129",
+                        "children": []
+                      },
+                      {
+                        "id": 130,
+                        "label": "Déclaration de libéralités supérieures à 15 000 francs (décompte final)",
+                        "type": "form",
+                        "campaign_id": 613,
+                        "download_path": "/api/frontend/latest/fr/downloads/campaigns/613/forms/130",
+                        "children": []
                       }
                     ]
                   }
@@ -19047,6 +19063,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "f6cbf960a923759225a9f708e5974376772af8994c93b308e225e1dc23323343"
+    "data_checksum_sha256": "82df349b2233608f5a2cb7c7fc385c11f1e9ed1765acdee568bfa4baafb8c86c"
   }
 }
